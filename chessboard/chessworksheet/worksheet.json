@@ -1,0 +1,266 @@
+{
+  "title": "chess_worksheet",
+  "questions": [
+    {
+      "type": "odd_one_out",
+      "prompt": "choose the Black King ",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/king1.gif",
+      "options": [
+        "images/rook1.gif",
+        "images/horse1.gif",
+        "images/sepoy1.gif",
+        "images/king1.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "Choose the Black Bishop",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/bishop1.gif",
+      "options": [
+        "images/bishop1.gif",
+        "images/queen1.gif",
+        "images/horse.gif",
+        "images/sepoy.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "choose the White queen ",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/queen.gif",
+      "options": [
+        "images/king1.gif",
+        "images/horse.gif",
+        "images/queen.gif",
+        "images/king.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "choose the black sepoy",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/sepoy1.gif",
+      "options": [
+        "images/sepoy1.gif",
+        "images/queen1.gif",
+        "images/horse.gif",
+        "images/sepoy.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "Choose the Black rook ",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/rook1.gif",
+      "options": [
+        "images/rook1.gif",
+        "images/horse1.gif",
+        "images/horse.gif",
+        "images/sepoy.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "choose White Horse",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/horse.gif",
+      "options": [
+        "images/rook1.gif",
+        "images/horse1.gif",
+        "images/king1.gif",
+        "images/horse.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "Choose White queen ",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/queen.gif",
+      "options": [
+        "images/king1.gif",
+        "images/horse.gif",
+        "images/sepoy.gif",
+        "images/queen.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "choose White sepoy",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/sepoy.gif",
+      "options": [
+        "images/king1.gif",
+        "images/sepoy.gif",
+        "images/queen.gif",
+        "images/king.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "choose White King",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/king.gif",
+      "options": [
+        "images/king1.gif",
+        "images/horse.gif",
+        "images/queen.gif",
+        "images/king.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "Choose Black Horse",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/horse1.gif",
+      "options": [
+        "images/horse1.gif",
+        "images/sepoy1.gif",
+        "images/horse.gif",
+        "images/sepoy.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "choose White bishop",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/bishop.gif",
+      "options": [
+        "images/queen1.gif",
+        "images/king1.gif",
+        "images/king.gif",
+        "images/bishop.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "Choose Black Queen",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/queen1.gif",
+      "options": [
+        "images/bishop1.gif",
+        "images/queen1.gif",
+        "images/king1.gif",
+        "images/horse.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "which coin has more straight direction : ROOK ",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/rook.gif",
+      "options": [
+        "images/sepoy.gif",
+        "images/bishop.gif",
+        "images/rook.gif",
+        "images/king.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "which coin has move L shape direction : Horse",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/horse1.gif",
+      "options": [
+        "images/horse1.gif",
+        "images/sepoy1.gif",
+        "images/bishop1.gif",
+        "images/queen1.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "which coin has power of bishop and rook : queen ( queen move diagonal and straight ) ",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/queen.gif",
+      "options": [
+        "images/king1.gif",
+        "images/horse.gif",
+        "images/sepoy.gif",
+        "images/queen.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "which coin move initial of game ,two step : sepoy",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/sepoy1.gif",
+      "options": [
+        "images/rook1.gif",
+        "images/horse1.gif",
+        "images/sepoy1.gif",
+        "images/bishop.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "which coin move one step any direction : King ",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "images/king.gif",
+      "options": [
+        "images/king1.gif",
+        "images/horse.gif",
+        "images/sepoy.gif",
+        "images/king.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "Which chess piece can be promoted when it reaches the opponent’s back rank? : sepoy",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "",
+      "options": [
+        "images/sepoy.gif",
+        "images/bishop.gif",
+        "images/queen.gif",
+        "images/king.gif"
+      ],
+      "pairs": []
+    },
+    {
+      "type": "odd_one_out",
+      "prompt": "Find the Odd One Out!",
+      "itemsPerRound": 4,
+      "questionMedia": "",
+      "answerMedia": "",
+      "options": [],
+      "pairs": []
+    }
+  ]
+}
